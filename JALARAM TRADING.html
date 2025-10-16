@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JALARAM TRADING .CO</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+        integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"
+        integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"
+        integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"
+        integrity="sha384-+sLIOodYLS7CIrQpBjl+C7nPvqq+FbNUBDunl/OZv93DB7Ln/533i8e/mZXLi/P+"
+        crossorigin="anonymous"></script>
+    <link rel="icon" type="image/x-icon" href="image/jalaram.png.png">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <meta name="description"
+        content="Dalal Jalaram Trading Co - Trusted agricultural commodity brokers dealing in grains, pulses, and spices across India.">
+    <meta name="keywords"
+        content="agriculture trading, grain brokering, pulses, dal, spices, Jalaram trading, Ahmedabad">
+    <meta name="author" content="Dalal Jalaram Trading Co">
+    <style>
+        body {
+            scroll-behavior: smooth;
+            font-family: Arial, sans-serif;
+        }
+        .navbar-dark .navbar-toggler-icon {
+            background-image: url("data:image/svg+xml;charset=utf8,%3Csvg ... %3E");
+        }
+        .navbar {
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+        }
+        .navbar-brand {
+            letter-spacing: 1px;
+        }
+        .nav-link {
+            color: rgb(255, 255, 255) !important;
+            margin-left: 15px;
+            font-weight: 500;
+            transition: color 0.3s ease, transform 0.2s ease;
+        }
+        .nav-link:hover {
+            color: #ffc107 !important;
+            transform: scale(1.05);
+        }
+        #home {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('image/generated-image.png') center/cover no-repeat;
+            color: white;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+        }
+        #aboutus img {
+            border-radius: 15px;
+            transition: transform 0.4s ease;
+        }
+        #aboutus img:hover {
+            transform: scale(1.03);
+        }
+        #aboutus h2 {
+            font-weight: bold;
+        }
+        #aboutus {
+            background: linear-gradient(to right, #f8f9fa, #ffffff);
+        }
+        .about-img {
+            max-width: 90%;
+            height: auto;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+        .about-img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.3);
+        }
+        @media (max-width: 768px) {
+            .about-img {
+                max-width: 100%;
+                margin-bottom: 20px;
+            }
+        }
+        .card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-radius: 15px;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+        .products_img {
+            height: 250px;
+            object-fit: cover;
+        }
+        input,
+        textarea {
+            border-radius: 8px !important;
+        }
+        input:focus,
+        textarea:focus {
+            border-color: #007bff;
+            box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+        }
+        #service {
+            background-color: rgb(235, 177, 69);
+            color: rgb(255, 255, 255);
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand font-weight-bold" href="#">JALARAM.CO</a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#aboutus">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#ourproducts">Our Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contactus">Contact Us</a></li>
+                    <li class="nav-item">
+                    <li class="nav-link" href="#"><i class="fa fa-shopping-cart"></i> Cart (<span
+                            id="cartCount">0</span>)</li>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <section id="home" class="vh-100 d-flex align-items-center justify-content-center text-center bg-light">
+        <div>
+            <h1>Hello, Welcome To Dalal Jalaram Trading .Co </h1>
+            <p class="lead">It's a Trading co.</p>
+            <a href="#aboutus" class="btn btn-primary mt-3">About Us</a>
+        </div>
+    </section>
+    <section id="aboutus" class="py-5 bg-light">
+        <div class="container" data-aos="fade-up">
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-4 mb-md-0 text-center">
+                    <img src="image/jalaram.png.png" alt="Jalaram Bapa" class="img-fluid about-img">
+                </div>
+                <div class="col-md-6">
+                    <h2 class="mb-3  text-center" id="service">About <span class="text">Us</span></h2>
+                    <h4 class="mb-3 text-secondary">Dalal Jalaram Trading Co</h4>
+                    <p class="text-muted">
+                        At <strong>Dalal Jalaram Trading Co</strong>, we are proud to be one of India's most reliable
+                        agricultural commodity brokers — connecting farmers, traders, and businesses with quality
+                        grains, pulses, and spices.
+                    </p>
+                    <p class="text-muted">
+                        With years of experience in the agri-market, we've built a reputation based on <strong>trust,
+                            transparency, and timely service</strong>.
+                        Our focus is on fair trade, efficient logistics, and dependable pricing — ensuring every client
+                        gets value and satisfaction.
+                    </p>
+                    <p class="text-muted">
+                        Whether you're sourcing raw grains or premium pulses, we act as your strategic partner in
+                        delivering
+                        the right products at the right time, every time.
+                    </p>
+                    <a href="#ourproducts" class="btn btn-outline-primary mt-3">Explore Our Products</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- services -->
+    <div class="container-fluid">
+        <div class="row py-5">
+            <div class="col-md-12 ">
+                <h2 class="text-center " id="service">SERVI<span class="text">CES</span></h2>
+            </div>
+        </div>
+        <div class="row py-4">
+            <div class="col-md-10 mx-auto">
+                <div class="row py-3">
+                    <div class="col-md-4">
+                        <div class="card card_1">
+                            <h2 class="text-danger text-center py-2">
+                                <i class="fa-solid fa-wheat-awn"></i>
+                            </h2>
+                            <div class="card-body">
+                                <div class="card-title text-center">
+                                    <h4>Grain Trading</h4>
+                                </div>
+                                <div class="card-text">Trusted brokering in all types of grains including wheat, rice,
+                                    maize, and barley — ensuring quality products and fair market prices.</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card card_2">
+                            <h2 class="text-info text-center py-2">
+                                <i class="fa-solid fa-truck-fast"></i>
+                            </h2>
+                            <div class="card-body">
+                                <div class="card-title text-center">
+                                    <h4>Pulses & Dal Brokering</h4>
+                                </div>
+                                <div class="card-text">Specialized in all varieties of pulses and dals such as toor,
+                                    moong, chana, urad, and masoor — connecting reliable buyers and sellers.</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card card_3">
+                            <h2 class="text-warning text-center py-2">
+                                <i class="fa-solid fa-money-bill-trend-up"></i>
+                            </h2>
+                            <div class="card-body">
+                                <div class="card-title text-center">
+                                    <h4>Spices Trading</h4>
+                                </div>
+                                <div class="card-text">We trade in top-quality Indian spices like cumin, coriander,
+                                    turmeric, and mustard seeds, meeting both local and export standards</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card card-body card_4">
+                            <h2 class="text-warning text-center py-2">
+                                <i class="fa-solid fa-wallet"></i>
+                            </h2>
+                            <div class="card-body">
+                                <div class="card-title text-center">
+                                    <h4>Market Insights & Price Guidance</h4>
+                                </div>
+                                <div class="card-text">Get up-to-date market trends and price guidance to make
+                                    confident, profitable trading decisions</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card card-body card_4">
+                            <h2 class="text-warning text-center py-2">
+                                <i class="fa-solid fa-truck-fast"></i>
+                            </h2>
+                            <div class="card-body">
+                                <div class="card-title text-center">
+                                    <h4>Logistics Support</h4>
+                                </div>
+                                <div class="card-text">We assist in smooth coordination and delivery, ensuring your
+                                    goods reach the destination safely and on time.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- products -->
+
+    <section id="ourproducts">
+        <div class="container-fluid">
+            <div class="row py-5">
+                <div class="col-md-12">
+                    <h2 class="text-center text" id="service">PRODU<span class="text">CT'S</span></h2>
+                </div>
+            </div>
+            <div class="row py-4">
+                <div class="col-md-10 mx-auto">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="card">
+                                <img src="image/pexels-pixabay-54084.jpg" alt="" class="card-img-top products_img">
+                                <div class="card-body">
+                                    <div class="card-title">
+                                        <h3 class="text-center">wheat</h3>
+                                    </div>
+                                    <div class="card-subtitle">Rs- <strong>30/kg </strong></div>
+                                    <div class="card-text">
+                                        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Impedit corporis
+                                        voluptates velit distinctio blanditiis iste, laudantium reiciendis magnam ullam
+                                        dolore quod, fuga laborum suscipit deserunt!
+                                    </div>
+                                    <div class="d-flex justify-content-between py-3">
+                                        <button type="button" class="btn btn-primary"
+                                            onclick="alert('Product Added in our cart Successfully')">Add to
+                                            Cart</button>
+                                        <button class="btn btn-success"><a href="products.html"
+                                                class="text-decoration-none text-white">Buy Now</a></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card">
+                                <img src="image/top-view-raw-rice-inside-plate-dark-desk.jpg" alt=""
+                                    class="card-img-top products_img">
+                                <div class="card-body">
+                                    <div class="card-title">
+                                        <h3 class="text-center">Rice</h3>
+                                    </div>
+                                    <div class="card-subtitle">Rs- <strong>75/kg </strong></div>
+                                    <div class="card-text">
+                                        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Impedit corporis
+                                        voluptates velit distinctio blanditiis iste, laudantium reiciendis magnam ullam
+                                        dolore quod, fuga laborum suscipit deserunt!
+                                    </div>
+                                    <div class="d-flex justify-content-between py-3">
+                                        <button type="button" class="btn btn-primary"
+                                            onclick="alert('Product Added in our cart Successfully')">Add to
+                                            Cart</button>
+                                        <button class="btn btn-success"><a href="products.html"
+                                                class="text-decoration-none text-white">Buy Now</a></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card">
+                                <img src="image/green-mung-beans.jpg" alt="" class="card-img-top products_img">
+                                <div class="card-body">
+                                    <div class="card-title">
+                                        <h3 class="text-center">Green Mung Dal</h3>
+                                    </div>
+                                    <div class="card-subtitle">Rs- <strong>160/kg </strong></div>
+                                    <div class="card-text">
+                                        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Impedit corporis
+                                        voluptates velit distinctio blanditiis iste, laudantium reiciendis magnam ullam
+                                        dolore quod, fuga laborum suscipit deserunt!
+                                    </div>
+                                    <div class="d-flex justify-content-between py-3">
+                                        <button type="button" class="btn btn-primary"
+                                            onclick="alert('Product Added in our cart Successfully')">Add to
+                                            Cart</button>
+                                        <button class="btn btn-success"><a href="products.html"
+                                                class="text-decoration-none text-white">Buy Now</a></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="row my-3">
+                        <div class="col-md-4">
+                            <div class="card">
+                                <img src="image/pexels-mart-production-8108209.jpg" alt=""
+                                    class="card-img-top products_img">
+                                <div class="card-body">
+                                    <div class="card-title">
+                                        <h3 class="text-center">Masoor Dal</h3>
+                                    </div>
+                                    <div class="card-subtitle">Rs- <strong>170/kg </strong></div>
+                                    <div class="card-text">
+                                        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Impedit corporis
+                                        voluptates velit distinctio blanditiis iste, laudantium reiciendis magnam ullam
+                                        dolore quod, fuga laborum suscipit deserunt!
+                                    </div>
+                                    <div class="d-flex justify-content-between py-3">
+                                        <button type="button" class="btn btn-primary"
+                                            onclick="alert('Product Added in our cart Successfully')">Add to
+                                            Cart</button>
+                                        <button class="btn btn-success"><a href="products.html"
+                                                class="text-decoration-none text-white">Buy Now</a></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card">
+                                <img src="image/spices.jpg" alt="" class="card-img-top products_img">
+                                <div class="card-body">
+                                    <div class="card-title">
+                                        <h3 class="text-center">Spices</h3>
+                                    </div>
+                                    <div class="card-subtitle">avg Rs- <strong>500-1000/kg </strong></div>
+                                    <div class="card-text">
+                                        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Impedit corporis
+                                        voluptates velit distinctio blanditiis iste, laudantium reiciendis magnam ullam
+                                        dolore quod, fuga laborum suscipit deserunt!
+                                    </div>
+                                    <div class="d-flex justify-content-between py-3">
+                                        <button type="button" class="btn btn-primary"
+                                            onclick="alert('Product Added in our cart Successfully')">Add to
+                                            Cart</button>
+                                        <button class="btn btn-success"><a href="products.html"
+                                                class="text-decoration-none text-white">Buy Now</a></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card">
+                                <img src="image/disiana-caballero-s4mpAZSvcbE-unsplash.jpg" alt=""
+                                    class="card-img-top products_img">
+                                <div class="card-body">
+                                    <div class="card-title">
+                                        <h3 class="text-center">pulses</h3>
+                                    </div>
+                                    <div class="card-subtitle">Rs- <strong>160/kg </strong></div>
+                                    <div class="card-text">
+                                        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Impedit corporis
+                                        voluptates velit distinctio blanditiis iste, laudantium reiciendis magnam ullam
+                                        dolore quod, fuga laborum suscipit deserunt!
+                                    </div>
+                                    <div class="d-flex justify-content-between py-3">
+                                        <button type="button" class="btn btn-primary"
+                                            onclick="alert('Product Added in our cart Successfully')">Add to
+                                            Cart</button>
+                                        <button class="btn btn-success"><a href="products.html"
+                                                class="text-decoration-none text-white">Buy Now</a></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact us -->
+
+    <div class="container-fluid">
+        <div class="row py-5">
+            <div class="col-md-12">
+                <h2 class="text-center text" id="service">LOCATI<span class="text">ON</span></h2>
+            </div>
+        </div>
+        <div class="row py-2">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2835.095920756987!2d72.5985453!3d23.032583499999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e843a3e6c83a5%3A0x8e257e2e068bcacb!2sKabutarkhana%2C%20CHOKHA%20BAZAAR%2C%20Chokha%20Bazar%2C%20Prem%20Darwaja%20Rd%2C%20Chokha%20Bazaar%2C%20Kalupur%2C%20Ahmedabad%2C%20Gujarat%20380002!5e1!3m2!1sen!2sin!4v1760441582417!5m2!1sen!2sin"
+                width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+            <!-- for inquiry -->
+
+        </div>
+        <div class="row py-3">
+            <div class="col-md-10 mx-auto">
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="row py-5">
+                            <div class="col-md-12">
+                                <h2 class="text-center text" id="service">For<span class="text">-Inquiry</span>
+                                </h2>
+                            </div>
+                        </div>
+                        <form action="index.html" name="contactForm" onsubmit="returnvalidateContactForm()"
+                            method="post">
+                            <div class="form-group">
+                                <label>Name : </label>
+                                <input type="text" class="form-control" placeholder="Enter your name here" name="name">
+                                <div class="error" id="nameErr"></div>
+                            </div>
+                            <div class="form-group">
+                                <label>email : </label>
+                                <input type="text" class="form-control" placeholder="Enter your email here"
+                                    name="email">
+                                <div class="error" id="emailErr"></div>
+                            </div>
+                            <div class="form-group">
+                                <label>Mobile : </label>
+                                <input type="text" class="form-control" placeholder="Enter your mobile here"
+                                    name="mobile" maxlength="10">
+                                <div class="error" id="mobileErr"></div>
+                            </div>
+                            <div class="form-group">
+                                <label>Message :</label>
+                                <textarea name="message" placeholder="Enter your message here"
+                                    class="form-control"></textarea>
+                                <div class="error" id="messageErr"></div>
+                            </div>
+                            <div class="form-group">
+                                <input type="submit" value="Submit" class="btn btn-secondary">
+                            </div>
+                        </form>
+                    </div>
+                    <!-- contact us -->
+
+                    <div class="col-md-6">
+                        <div class="row py-5">
+                            <div class="col-md-12">
+                                <h2 class="text-center " id="service">Contact<span class="text">-Us </span>
+                                </h2>
+                            </div>
+                        </div>
+                        <form action="index.html" name="contactForm" onsubmit="returnvalidateContactForm()"
+                            method="post">
+                            <div class="text-center">
+                                <h3 class="text-danger">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </h3>
+                                <h6 class="text-info">Email</h6>
+                                <p class="text-secondary">dalaljalaram10@gmail.com</p>
+                            </div>
+                            <div class="text-center my-2">
+                                <h3 class="text-danger">
+                                    <i class="fa-solid fa-phone-volume"></i>
+                                </h3>
+                                <h6 class="text-info">Mobile No</h6>
+                                <p class="text-secondary">+91 9904039421</p>
+                            </div>
+
+                            <div class="text-center my-2">
+                                <h3 class="text-danger">
+                                    <i class="fa-solid fa-location"></i>
+                                </h3>
+                                <h6 class="text-info">Address</h6>
+                                <p class="text-secondary">kalupur ahmedabad</p>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- footer -->
+
+        <div class="container-fluid bg-dark">
+            <div class="row py-3">
+                <div class="col-md-12 text-center text-white">
+                    All rights reserved @ 2025 | Made by
+                    <a class="text-decoration-none text-white">Jalaram Trading Co.</a>
+                </div>
+            </div>
+        </div>
+        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+        <script>AOS.init({ duration: 1000, once: true });</script>
+</body>
+
+</html>
